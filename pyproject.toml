@@ -1,0 +1,10 @@
+[project]
+name = "local-chatgpt"
+version = "0.1.0"
+description = "LOCAL-CHATGPT: A Local ChatGPT Implementation for Personal Use"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "chainlit>=2.10.1",
+    "ollama>=0.6.1",
+]
